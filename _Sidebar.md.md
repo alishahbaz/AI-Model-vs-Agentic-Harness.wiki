@@ -1,7 +1,6 @@
 # Wiki
 
 - [[Home]]
-- [[README]]
 
 ## Core pages
 
